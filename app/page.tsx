@@ -354,7 +354,7 @@ export default function Portfolio() {
                   className="px-6 py-3 text-base bg-slate-700/40 border-slate-600 hover:bg-slate-600/40 text-slate-100 hover:border-cyan-400/50 hover:shadow-lg hover:shadow-cyan-400/20 transition-all duration-300 w-full sm:w-auto"
                 >
                   <a
-                    href="/Priyanshu_Sahay_CV.pdf"
+                    href="/Priyanshu_Sahay _CV (UI).pdf"
                     download="Priyanshu_Sahay_CV.pdf"
                     className="flex items-center gap-2"
                   >
